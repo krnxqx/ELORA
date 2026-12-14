@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Послуги — ÉLORA</title>
+  <meta name="description" content="Прайс послуг салону краси ÉLORA: стрижки, фарбування, макіяж, манікюр.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">É<span>LORA</span></a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Головна</a>
+        <a href="services.html" class="nav-link active" data-i18n="nav.services">Послуги</a>
+        <a href="booking.html" class="nav-link" data-i18n="nav.booking">Запис</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="uk">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="booking.html" class="btn btn-primary" data-i18n="nav.book">Записатися</a>
+        <button class="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="services-page section">
+    <div class="container">
+      <div class="section-header">
+        <h1 data-i18n="services.title">Наші послуги</h1>
+        <p data-i18n="services.subtitle">Професійний догляд з любов’ю до деталей</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Hair -->
+        <div class="service-category">
+          <h3 data-i18n="cat.hair">Волосся</h3>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.cut-w">Стрижка жіноча</span>
+            <span class="service-price">1200 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.cut-m">Стрижка чоловіча</span>
+            <span class="service-price">650 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.style">Укладка</span>
+            <span class="service-price">900 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.color">Фарбування в один тон</span>
+            <span class="service-price">2200 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.complex">Складне фарбування / мелірування</span>
+            <span class="service-price">від 3200 грн</span>
+          </div>
+        </div>
+
+        <!-- Makeup -->
+        <div class="service-category">
+          <h3 data-i18n="cat.makeup">Макіяж</h3>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.day">Денний / нюдовий макіяж</span>
+            <span class="service-price">1100 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.evening">Вечірній / святковий макіяж</span>
+            <span class="service-price">1600 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.bridal">Макіяж для фотосесії / нареченої</span>
+            <span class="service-price">2500 грн</span>
+          </div>
+        </div>
+
+        <!-- Manicure -->
+        <div class="service-category">
+          <h3 data-i18n="cat.manicure">Манікюр</h3>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.manicure">Манікюр без покриття</span>
+            <span class="service-price">550 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.gel">Манікюр + гель-лак</span>
+            <span class="service-price">950 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.remove">Зняття гель-лаку</span>
+            <span class="service-price">250 грн</span>
+          </div>
+          <div class="service-item">
+            <span class="service-name" data-i18n="s.design">Простий дизайн (+)</span>
+            <span class="service-price">+200 грн</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 48px;">
+        <a href="booking.html" class="btn btn-primary" data-i18n="nav.book">Записатися</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">É<span>LORA</span></a>
+          <p data-i18n="footer.tagline">Салон краси в серці Києва</p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.nav">Навігація</h4>
+          <a href="index.html" data-i18n="nav.home">Головна</a>
+          <a href="services.html" data-i18n="nav.services">Послуги</a>
+          <a href="booking.html" data-i18n="nav.booking">Запис</a>
+          <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.contacts">Зв’язок</h4>
+          <a href="tel:+380689210866">+380 68 921 08 66</a>
+          <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+          <p style="opacity:0.7; margin-top:8px;">вул. Шота Руставелі, 16<br>Київ</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © Куца Каріна, 2026 · <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

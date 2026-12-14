@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — ÉLORA</title>
+  <meta name="description" content="Контакти салону краси ÉLORA: адреса, телефон, години роботи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">É<span>LORA</span></a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Головна</a>
+        <a href="services.html" class="nav-link" data-i18n="nav.services">Послуги</a>
+        <a href="booking.html" class="nav-link" data-i18n="nav.booking">Запис</a>
+        <a href="contacts.html" class="nav-link active" data-i18n="nav.contacts">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="uk">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="booking.html" class="btn btn-primary" data-i18n="nav.book">Записатися</a>
+        <button class="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="contacts-page section">
+    <div class="container">
+      <div class="contacts-grid">
+        <div class="contact-info">
+          <h1 data-i18n="contacts.title">Контакти</h1>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4 data-i18n="contacts.address">Адреса</h4>
+              <p>вул. Шота Руставелі, 16<br>Київ, Україна</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4 data-i18n="contacts.phone">Телефон</h4>
+              <a href="tel:+380689210866">+380 68 921 08 66</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4 data-i18n="contacts.hours">Години роботи</h4>
+              <p data-i18n="contacts.hours-val">Щодня 9:00 – 21:00</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 data-i18n="contacts.form-title">Написати нам</h3>
+
+          <form data-form="contact">
+            <div class="form-group">
+              <label data-i18n="form.name">Ваше ім’я</label>
+              <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form.phone">Номер телефону</label>
+              <input type="tel" name="phone" required>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form.message">Ваше повідомлення</label>
+              <textarea name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" data-i18n="contacts.send">Надіслати повідомлення</button>
+          </form>
+
+          <div class="form-success">
+            <div class="emoji">💌</div>
+            <h3 data-i18n="form.success.contact">Дякуємо! Ми відповімо вам найближчим часом 💌</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-placeholder">
+        <div>
+          <strong data-i18n="contacts.map">Київ, вул. Шота Руставелі, 16</strong><br>
+          <span style="font-size: 0.9rem; opacity: 0.8;">(тут можна пізніше вставити Google Maps)</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">É<span>LORA</span></a>
+          <p data-i18n="footer.tagline">Салон краси в серці Києва</p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.nav">Навігація</h4>
+          <a href="index.html" data-i18n="nav.home">Головна</a>
+          <a href="services.html" data-i18n="nav.services">Послуги</a>
+          <a href="booking.html" data-i18n="nav.booking">Запис</a>
+          <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.contacts">Зв’язок</h4>
+          <a href="tel:+380689210866">+380 68 921 08 66</a>
+          <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+          <p style="opacity:0.7; margin-top:8px;">вул. Шота Руставелі, 16<br>Київ</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © Куца Каріна, 2026 · <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

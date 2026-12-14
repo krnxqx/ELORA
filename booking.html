@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запис онлайн — ÉLORA</title>
+  <meta name="description" content="Онлайн-запис до салону краси ÉLORA в Києві.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">É<span>LORA</span></a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Головна</a>
+        <a href="services.html" class="nav-link" data-i18n="nav.services">Послуги</a>
+        <a href="booking.html" class="nav-link active" data-i18n="nav.booking">Запис</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="uk">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="booking.html" class="btn btn-primary" data-i18n="nav.book">Записатися</a>
+        <button class="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="booking-page">
+    <div class="container">
+      <div class="booking-wrapper">
+        <h1 data-i18n="booking.title">Онлайн-запис</h1>
+        <p data-i18n="booking.subtitle">Залиште заявку — і ми зв’яжемося з вами для підтвердження</p>
+
+        <form data-form="booking">
+          <div class="form-group">
+            <label data-i18n="form.name">Ваше ім’я</label>
+            <input type="text" name="name" required placeholder="Анна">
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="form.phone">Номер телефону</label>
+            <input type="tel" name="phone" required placeholder="+380">
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="form.service">Оберіть послугу</label>
+            <select name="service" required data-i18n-options>
+              <option value="" data-i18n="form.select">— оберіть послугу —</option>
+              <option value="cut-w" data-i18n="s.cut-w">Стрижка жіноча</option>
+              <option value="cut-m" data-i18n="s.cut-m">Стрижка чоловіча</option>
+              <option value="style" data-i18n="s.style">Укладка</option>
+              <option value="color" data-i18n="s.color">Фарбування в один тон</option>
+              <option value="complex" data-i18n="s.complex">Складне фарбування / мелірування</option>
+              <option value="day" data-i18n="s.day">Денний / нюдовий макіяж</option>
+              <option value="evening" data-i18n="s.evening">Вечірній / святковий макіяж</option>
+              <option value="bridal" data-i18n="s.bridal">Макіяж для фотосесії / нареченої</option>
+              <option value="manicure" data-i18n="s.manicure">Манікюр без покриття</option>
+              <option value="gel" data-i18n="s.gel">Манікюр + гель-лак</option>
+              <option value="remove" data-i18n="s.remove">Зняття гель-лаку</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form.date">Бажана дата</label>
+              <input type="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form.time">Бажаний час</label>
+              <input type="time" name="time" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="form.comment">Коментар (необов’язково)</label>
+            <textarea name="comment" data-i18n-placeholder="form.comment" placeholder="Коментар (необов’язково)"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit" data-i18n="form.submit">Записатися</button>
+        </form>
+
+        <div class="form-success">
+          <div class="emoji">💗</div>
+          <h3 data-i18n="form.success.title">Дякуємо за запис 💗</h3>
+          <p data-i18n="form.success.text">Невдовзі наш менеджер зв’яжеться з вами для уточнення деталей 🥰</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">É<span>LORA</span></a>
+          <p data-i18n="footer.tagline">Салон краси в серці Києва</p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.nav">Навігація</h4>
+          <a href="index.html" data-i18n="nav.home">Головна</a>
+          <a href="services.html" data-i18n="nav.services">Послуги</a>
+          <a href="booking.html" data-i18n="nav.booking">Запис</a>
+          <a href="contacts.html" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.contacts">Зв’язок</h4>
+          <a href="tel:+380689210866">+380 68 921 08 66</a>
+          <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+          <p style="opacity:0.7; margin-top:8px;">вул. Шота Руставелі, 16<br>Київ</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © Куца Каріна, 2026 · <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
